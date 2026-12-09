@@ -259,16 +259,6 @@ ol {
   opacity: 1;
 }
 
-.result__video-container {
-  margin-bottom: 16px;
-}
-
-.result__video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .visually-hidden {
   position: absolute;
   inline-size: 1px;
